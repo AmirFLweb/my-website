@@ -480,6 +480,124 @@ document.querySelectorAll(".reveal").forEach(item => {
   observer.observe(item);
 });
 </script>
+<!-- Contact Section -->
+<section id="contact" class="contact-section">
+  <div class="contact-container">
+    <h2>Get In Touch</h2>
+    <p class="contact-subtitle">
+      Let's connect and stay in touch.
+    </p>
 
+    <div class="contact-cards">
+
+      <a href="https://t.me/cagayu"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="contact-card telegram">
+        <span class="contact-icon">✈</span>
+        <h3>Telegram</h3>
+        <p>@cagayu</p>
+        <span class="contact-link">Message Me ↗</span>
+      </a>
+
+      <a href="https://instagram.com/amirr_aliiabadi"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="contact-card instagram">
+        <span class="contact-icon">◎</span>
+        <h3>Instagram</h3>
+        <p>@amirr_aliiabadi</p>
+        <span class="contact-link">Follow Me ↗</span>
+      </a>
+
+      <a href="https://t.me/cagayu"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="contact-card admin">
+        <span class="contact-icon">✉</span>
+        <h3>Contact Admin</h3>
+        <p>Direct Contact</p>
+        <span class="contact-link">Contact Me ↗</span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<style>
+.contact-section {
+  padding: 80px 20px;
+  text-align: center;
+  color: #fff;
+}
+
+.contact-container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.contact-section h2 {
+  font-size: 32px;
+  color: #60a5fa;
+  margin-bottom: 12px;
+}
+
+.contact-subtitle {
+  color: #94a3b8;
+  margin-bottom: 35px;
+}
+
+.contact-cards {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.contact-card {
+  display: block;
+  padding: 30px 20px;
+  text-decoration: none;
+  color: #fff;
+  background: rgba(30, 41, 59, 0.65);
+  border: 1px solid rgba(96, 165, 250, 0.25);
+  border-radius: 18px;
+  transition: 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-7px);
+  border-color: #60a5fa;
+  box-shadow: 0 10px 35px rgba(59, 130, 246, 0.2);
+}
+
+.contact-icon {
+  font-size: 38px;
+  color: #60a5fa;
+}
+
+.contact-card h3 {
+  margin: 15px 0 8px;
+}
+
+.contact-card p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.contact-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: #60a5fa;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .contact-section {
+    padding: 55px 15px;
+  }
+}
+</style>
 </body>
 </html>
