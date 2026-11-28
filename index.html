@@ -1,603 +1,165 @@
-[11/27/2026 2:21 PM] 𓁶am‌ir: <!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AmirFL | Personal Portfolio</title>
-
+<meta name="theme-color" content="#080912">
+<title>AmirFL | دنیای من</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap');
-
+  /* AmirFL Purple Neon Effects */
 :root {
-  --bg: #080610;
-  --purple: #a855f7;
-  --pink: #e879f9;
-  --card: #151020;
-  --text: #f5efff;
-  --muted: #aaa0b9;
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
+    --neon-purple: #a855f7;
 }
 
 body {
-  background: var(--bg);
-  color: var(--text);
-  font-family: 'Poppins', sans-serif;
-  overflow-x: hidden;
+    background-color: #080612;
 }
 
-body::before {
-  content: "";
-  position: fixed;
-  width: 500px;
-  height: 500px;
-  background: #8310d4;
-  filter: blur(180px);
-  opacity: .18;
-  top: 10%;
-  left: -250px;
-  z-index: -1;
+button, a {
+    transition: all 0.3s ease;
 }
 
-body::after {
-  content: "";
-  position: fixed;
-  width: 400px;
-  height: 400px;
-  background: #4f46e5;
-  filter: blur(180px);
-  opacity: .15;
-  bottom: 0;
-  right: -200px;
-  z-index: -1;
+button:hover, a:hover {
+    text-shadow: 0 0 10px var(--neon-purple);
+    filter: drop-shadow(0 0 8px var(--neon-purple));
 }
-
-a {
-  text-decoration: none;
-  color: inherit;
-}
-
-header {
-  width: 100%;
-  padding: 22px 8%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  position: fixed;
-  top: 0;
-  z-index: 100;
-  background: rgba(8,6,16,.85);
-  backdrop-filter: blur(15px);
-  border-bottom: 1px solid #ffffff12;
-}
-
-.logo {
-  font-family: 'Orbitron', sans-serif;
-  font-size: 25px;
-  font-weight: 800;
-  color: white;
-}
-
-.logo span {
-  color: var(--purple);
-  text-shadow: 0 0 15px var(--purple);
-}
-
-nav {
-  display: flex;
-  gap: 30px;
-}
-
-nav a {
-  color: #c9bfd6;
-  font-size: 13px;
-  transition: .3s;
-}
-
-nav a:hover {
-  color: var(--pink);
-}
-
-.contact-btn, .main-btn {
-  padding: 11px 23px;
-  background: linear-gradient(100deg,#7c3aed,#c026d3);
-  border-radius: 8px;
-  color: white;
-  font-size: 13px;
-  box-shadow: 0 0 20px #a855f755;
-  transition: .3s;
-  display: inline-block;
-}
-
-.contact-btn:hover, .main-btn:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 0 30px #c026d399;
-}
-
-.hero {
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 140px 10% 80px;
-  gap: 50px;
-}
-
-.hero-content {
-  max-width: 600px;
-}
-
-.tag {
-  color: var(--pink);
-  letter-spacing: 4px;
-  font-size: 12px;
-  margin-bottom: 20px;
-}
-
-.hero h1 {
-  font-size: clamp(42px,7vw,76px);
-  line-height: 1.15;
-  font-weight: 800;
-}
-
-.hero h1 span {
-  background: linear-gradient(90deg,#a855f7,#ec4899);
-  -webkit-background-clip: text;
-  color: transparent;
-}
-
-.hero p {
-  color: var(--muted);
-  margin: 25px 0 32px;
-  line-height: 2;
-  max-width: 480px;
-}
-
-.hero-image {
-  width: 340px;
-  height: 390px;
-  border: 1px solid #a855f755;
-  border-radius: 25px;
-  background: linear-gradient(145deg,#291344,#100b1c);
-  box-shadow: 0 0 50px #a855f733;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  position: relative;
-  overflow: hidden;
-}
-
-.hero-image::before {
-  content: "";
-  position: absolute;
-  width: 250px;
-  height: 250px;
-  background: #a855f7;
-  filter: blur(90px);
-  opacity: .5;
-}
-
-.avatar {
-  font-family: 'Orbitron',sans-serif;
-  font-size: 100px;
-  font-weight: 800;
-  color: white;
-  text-shadow: 0 0 35px #c084fc;
-  z-index: 1;
-}
-
-.section {
-  padding: 100px 10%;
-}
-
-.section-title {
-  text-align: center;
-  font-size: 35px;
-  margin-bottom: 55px;
-}
-
-.section-title span {
-  color: var(--purple);
-}
-
-.about-box {
-  max-width: 850px;
-  margin: auto;
-  padding: 35px;
-  background: var(--card);
-  border: 1px solid #ffffff12;
-  border-radius: 18px;
-  line-height: 2.2;
-  color: var(--muted);
-  text-align: center;
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-  gap: 22px;
-}
-
-.card {
-  background: linear-gradient(145deg,#1b1428,#100c19);
-  padding: 30px;
-  border: 1px solid #a855f722;
-  border-radius: 16px;
-  transition: .35s;
-}
-
-.card:hover {
-  transform: translateY(-9px);
-  border-color: var(--purple);
-  box-shadow: 0 10px 35px #a855f722;
-}
-
-.card .icon {
-  font-size: 35px;
-  margin-bottom: 18px;
-}
-[11/27/2026 2:21 PM] 𓁶am‌ir: .card h3 {
-  margin-bottom: 12px;
-  color: var(--pink);
-}
-
-.card p {
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.9;
-}
-
-.project {
-  min-height: 190px;
-}
-
-.project span {
-  color: var(--purple);
-  font-size: 12px;
-}
-
-.contact-area {
-  text-align: center;
-  background: linear-gradient(145deg,#1a1029,#0d0915);
-  border: 1px solid #a855f733;
-  padding: 55px 20px;
-  border-radius: 20px;
-}
-
-.contact-area p {
-  color: var(--muted);
-  margin: 20px 0 30px;
-}
-
-footer {
-  text-align: center;
-  padding: 30px;
-  color: #847a91;
-  border-top: 1px solid #ffffff12;
-  font-size: 12px;
-}
-
-footer span {
-  color: var(--pink);
-}
-
-.reveal {
-  opacity: 0;
-  transform: translateY(25px);
-  transition: .8s;
-}
-
-.reveal.show {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-@media(max-width:750px) {
-  header {
-    padding: 18px 5%;
-  }
-
-  nav {
-    gap: 12px;
-  }
-
-  nav a {
-    font-size: 10px;
-  }
-
-  .contact-btn {
-    display: none;
-  }
-
-  .hero {
-    flex-direction: column-reverse;
-    text-align: center;
-    padding: 140px 7% 70px;
-  }
-
-  .hero-image {
-    width: 260px;
-    height: 280px;
-  }
-
-  .hero p {
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  .section {
-    padding: 75px 7%;
-  }
-}
-
-@media(max-width:380px) {
-  nav {
-    gap: 8px;
-  }
-  nav a {
-    font-size: 9px;
-  }
-}
+:root{--bg:#070811;--panel:#111522;--panel2:#171d2d;--text:#f4f6ff;--muted:#a4abc0;--blue:#4f8cff;--cyan:#39d7ff;--purple:#925cff;--line:#ffffff16}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{font-family:"Vazirmatn",sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;width:420px;height:420px;border-radius:50%;filter:blur(150px);opacity:.16;z-index:-2;pointer-events:none}
+body:before{background:#245cff;top:4%;right:-220px}body:after{background:#762bff;bottom:-180px;left:-220px}
+a{color:inherit;text-decoration:none}
+#particles{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.55}
+header{position:fixed;z-index:20;top:0;left:0;width:100%;padding:17px 7%;display:flex;align-items:center;justify-content:space-between;background:#080a14c9;border-bottom:1px solid var(--line);backdrop-filter:blur(18px)}
+.logo{font:800 25px Orbitron,sans-serif;direction:ltr;color:#fff;letter-spacing:1px}.logo span{color:var(--cyan);text-shadow:0 0 18px #39d7ff99}
+nav{display:flex;gap:25px}nav a{font-size:13px;color:#c3c9da;transition:.25s}nav a:hover{color:var(--cyan)}
+.header-btn,.btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 20px;border-radius:9px;background:linear-gradient(110deg,#2367e9,#7139d9);box-shadow:0 8px 28px #285eea40;color:white;font-size:13px;font-weight:700;transition:.25s}
+.header-btn:hover,.btn:hover{transform:translateY(-3px);box-shadow:0 12px 32px #285eea70}
+.menu-btn{display:none;background:none;border:1px solid var(--line);color:white;border-radius:8px;padding:7px 10px;font-size:20px}
+.hero{min-height:100vh;padding:145px 9% 80px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:55px;perspective:1200px}
+.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:3px;font-weight:800;margin-bottom:18px}
+.hero h1{font-size:clamp(42px,6vw,76px);line-height:1.25;font-weight:900}
+.hero h1 span{display:inline-block;background:linear-gradient(90deg,#fff,#63dfff 45%,#9870ff);background-clip:text;-webkit-background-clip:text;color:transparent;direction:ltr}
+.hero-copy{color:var(--muted);line-height:2.2;max-width:560px;margin:22px 0 30px;font-size:15px}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.btn.ghost{background:#ffffff0b;border:1px solid #ffffff25;box-shadow:none}
+.hero-art{height:510px;position:relative;display:grid;place-items:center;transform-style:preserve-3d;transition:transform .15s ease-out}
+.orbit{position:absolute;width:390px;height:390px;border:1px solid #55baff45;border-radius:50%;transform:rotateX(67deg) rotateZ(-25deg);box-shadow:0 0 55px #2769ff18}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #9b6cff55;border-radius:50%;inset:28px;transform:rotateZ(40deg)}.orbit:after{inset:62px;border-color:#45dfff35}
+.hero-core{position:relative;width:min(370px,90%);height:420px;border-radius:30px;overflow:hidden;background:linear-gradient(145deg,#17294c,#111322 55%,#26154b);border:1px solid #70baff66;box-shadow:0 30px 100px #1b56c755,inset 0 0 50px #62baff15;transform:translateZ(45px)}
+.hero-core:before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:#247cff;filter:blur(75px);opacity:.5;top:35px;left:55px}
+.hero-core:after{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 25%,#050713cc 100%)}
+.core-mark{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;z-index:2}
+.core-mark strong{font:900 clamp(95px,15vw,150px) Orbitron,sans-serif;letter-spacing:-12px;color:#f4f8ff;text-shadow:0 0 18px #55baff,0 0 65px #367aff;direction:ltr}
+.core-mark small{font:700 12px Orbitron,sans-serif;letter-spacing:6px;color:#8deaff;direction:ltr}
+.energy{position:absolute;width:170%;height:2px;top:50%;left:-35%;background:linear-gradient(90deg,transparent,#8eeaff,transparent);box-shadow:0 0 20px #39d7ff;transform:rotate(-35deg);z-index:3}
+.floating{position:absolute;z-index:4;padding:11px 16px;border:1px solid #75baff55;border-radius:12px;background:#0c1328d9;backdrop-filter:blur(10px);font-size:12px;box-shadow:0 10px 30px #0007}
+.f1{top:50px;right:-10px}.f2{bottom:65px;left:-18px}.f3{top:48%;left:-38px}
+.section{padding:100px 9%;}.section-title{text-align:center;font-size:34px;font-weight:900;margin-bottom:15px}.section-title span{color:var(--cyan)}.section-sub{text-align:center;color:var(--muted);font-size:14px;margin-bottom:48px}
+.about-box{max-width:900px;margin:auto;padding:35px;background:linear-gradient(145deg,#151b2b,#0d111e);border:1px solid var(--line);border-radius:20px;color:var(--muted);line-height:2.3;text-align:center;box-shadow:0 20px 60px #0003}
+.characters{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.character{min-height:330px;position:relative;overflow:hidden;border-radius:20px;border:1px solid #ffffff1b;background:linear-gradient(145deg,#18233b,#0d101b);padding:25px;transform-style:preserve-3d;transition:.35s;isolation:isolate}
+.character:hover{transform:translateY(-9px) rotateX(3deg);border-color:#54baff88;box-shadow:0 25px 55px #1e58a833}
+.character:before{content:"";position:absolute;width:240px;height:240px;border-radius:50%;filter:blur(65px);opacity:.35;z-index:-1;right:15%;top:5%}
+.character:nth-child(1):before{background:#8b48ff}.character:nth-child(2):before{background:#2c8cff}.character:nth-child(3):before{background:#ff653e}
+.char-symbol{height:175px;display:grid;place-items:center;font-size:86px;font-weight:900;color:#dcecff;text-shadow:0 0 30px #56aaff;transform:translateZ(35px)}
+.character:nth-child(2) .char-symbol{color:#b6c9ff;text-shadow:0 0 30px #596fff}.character:nth-child(3) .char-symbol{color:#ffc0a0;text-shadow:0 0 30px #ff653e}
+.character h3{font-size:21px;margin:5px 0 8px}.character p{font-size:12px;color:var(--muted);line-height:1.9}.char-tag{display:inline-block;margin-top:14px;color:var(--cyan);font-size:10px;letter-spacing:2px;font-weight:800}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.card{padding:26px;border-radius:17px;background:linear-gradient(145deg,#171e30,#0e1220);border:1px solid var(--line);transition:.3s}
+.card:hover{transform:translateY(-7px);border-color:#4e9cff88;box-shadow:0 15px 40px #1c5dd022}.card .icon{font-size:30px;margin-bottom:13px}.card h3{color:#8bdfff;margin-bottom:9px}.card p{font-size:13px;color:var(--muted);line-height:2}
+.project span{font:700 10px Orbitron,sans-serif;color:var(--cyan);letter-spacing:2px}.project h3{margin:12px 0}
+.contact-area{text-align:center;padding:55px 22px;border:1px solid #55aaff44;border-radius:22px;background:linear-gradient(145deg,#182541,#101323);box-shadow:0 20px 60px #0004}
+.contact-area p{color:var(--muted);margin:15px 0 27px}.socials{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin-top:22px}.socials a{border:1px solid #ffffff25;padding:10px 18px;border-radius:10px;color:#dceaff;font-size:13px;transition:.25s}.socials a:hover{border-color:var(--cyan);color:var(--cyan)}
+footer{text-align:center;padding:28px;color:#7e879e;border-top:1px solid var(--line);font-size:12px}footer span{color:var(--cyan)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}.reveal.show{opacity:1;transform:translateY(0)}
+@media(max-width:850px){.hero{grid-template-columns:1fr;text-align:center;padding-top:125px;gap:15px}.hero-copy{margin-inline:auto}.hero-actions{justify-content:center}.hero-art{height:430px}.hero-core{height:360px}.characters{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){header{padding:13px 5%}.menu-btn{display:block}nav{display:none;position:absolute;top:66px;right:5%;left:5%;padding:18px;background:#101625;border:1px solid var(--line);border-radius:13px;flex-direction:column;gap:16px}nav.open{display:flex}.header-btn{display:none}.section{padding:75px 6%}.section-title{font-size:28px}.characters{grid-template-columns:1fr}.character{min-height:280px}.char-symbol{height:130px}.hero-art{height:380px}.hero-core{width:290px;height:330px}.orbit{width:300px;height:300px}.f1{right:0}.f2{left:0}.f3{left:-5px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 </style>
 </head>
-
 <body>
-
+<canvas id="particles"></canvas>
 <header>
-  <a href="#home" class="logo">Amir<span>FL.</span></a>
-
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
+  <a class="logo" href="#home">Amir<span>FL.</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="باز کردن منو">☰</button>
+  <nav id="nav">
+    <a href="#home">خانه</a><a href="#about">درباره من</a><a href="#characters">کاراکترها</a><a href="#skills">مهارت‌ها</a><a href="#projects">پروژه‌ها</a>
   </nav>
-
-  <a href="#contact" class="contact-btn">Hire Me</a>
+  <a class="header-btn" href="#contact">ارتباط با من</a>
 </header>
 
+<main>
 <section class="hero" id="home">
-  <div class="hero-content">
-    <div class="tag">WELCOME TO MY WORLD</div>
-
-    <h1>Hello, I'm<br>
-      <span>AmirFL.</span>
-    </h1>
-
-    <p>
-      I'm passionate about technology, programming
-      and modern web design. I love creating beautiful
-      digital experiences and learning new things.
-    </p>
-
-    <a href="#projects" class="main-btn">Explore My Work →</a>
+  <div class="hero-content reveal">
+    <div class="eyebrow">به دنیای من خوش اومدی</div>
+    <h1>من <span>AmirFL</span> هستم<br>اینجا دنیای منه.</h1>
+    <p class="hero-copy">ترکیبی از تکنولوژی، طراحی مدرن و دنیای انیمه. اینجا قراره ایده‌ها شکل بگیرن و به تجربه‌های دیجیتال متفاوت تبدیل بشن.</p>
+    <div class="hero-actions"><a class="btn" href="#characters">ورود به دنیای انیمه</a><a class="btn ghost" href="#projects">دیدن پروژه‌ها</a></div>
   </div>
-
-  <div class="hero-image">
-    <div class="avatar">AF</div>
+  <div class="hero-art" id="heroArt">
+    <div class="orbit"></div>
+    <div class="hero-core"><div class="energy"></div><div class="core-mark"><strong>FL</strong><small>AMIR • PORTFOLIO</small></div></div>
+    <div class="floating f1">⚡ دنیای انیمه</div><div class="floating f2">3D • MOTION • DESIGN</div><div class="floating f3">AMIRFL_01</div>
   </div>
 </section>
 
 <section class="section reveal" id="about">
-  <h2 class="section-title">About <span>Me</span></h2>
+  <h2 class="section-title">درباره <span>من</span></h2><p class="section-sub">کمی درباره دنیای AmirFL</p>
+  <div class="about-box">سلام! من امیرم و به دنیای تکنولوژی، طراحی وب و ساخت تجربه‌های دیجیتال علاقه دارم. این وب‌سایت فضای شخصی منه؛ جایی برای نمایش علاقه‌مندی‌ها، مهارت‌ها و پروژه‌هایی که با خلاقیت می‌سازم.</div>
+</section>
 
-  <div class="about-box">
-    Hello! I'm AmirFL. Welcome to my personal website.
-    I'm interested in technology, web development
-    and creative digital projects.
-
-    <br>
-    My goal is to improve my skills and build amazing websites.
+<section class="section reveal" id="characters">
+  <h2 class="section-title">کاراکترهای <span>مورد علاقه</span></h2><p class="section-sub">الهام‌گرفته از دنیای انیمه؛ با حال‌وهوای تاریک و حماسی</p>
+  <div class="characters">
+    <article class="character"><div class="char-symbol">う</div><h3>ساسکه اوچیها</h3><p>تمرکز، قدرت و اراده؛ یکی از چهره‌های ماندگار دنیای ناروتو.</p><span class="char-tag">NARUTO • UCHIHA</span></article>
+    <article class="character"><div class="char-symbol">影</div><h3>ناروتو اوزوماکی</h3><p>پشتکار و تسلیم‌نشدن؛ نماد حرکت رو به جلو و رسیدن به هدف.</p><span class="char-tag">NARUTO • UZUMAKI</span></article>
+    <article class="character"><div class="char-symbol">斬</div><h3>ایچیگو کوروساکی</h3><p>شجاعت و محافظت از دیگران؛ قهرمان دنیای بلیچ.</p><span class="char-tag">BLEACH • KUROSAKI</span></article>
   </div>
 </section>
 
 <section class="section reveal" id="skills">
-  <h2 class="section-title">My <span>Skills</span></h2>
-
+  <h2 class="section-title">مهارت‌های <span>من</span></h2><p class="section-sub">چیزهایی که یاد می‌گیرم و توسعه می‌دم</p>
   <div class="cards">
-    <div class="card">
-      <div class="icon">🌐</div>
-      <h3>HTML</h3>
-      <p>Building the structure of modern websites.</p>
-    </div>
-
-    <div class="card">
-      <div class="icon">🎨</div>
-      <h3>CSS</h3>
-      <p>Creating beautiful designs and animations.</p>
-    </div>
-
-    <div class="card">
-      <div class="icon">⚡</div>
-      <h3>JavaScript</h3>
-      <p>Learning to create interactive websites.</p>
-    </div>
-
-    <div class="card">
-      <div class="icon">💻</div>
-      <h3>Web Design</h3>
-      <p>Exploring creative and modern web experiences.</p>
-    </div>
+    <article class="card"><div class="icon">⌨️</div><h3>HTML</h3><p>ساختاردهی صفحات وب و پیاده‌سازی بخش‌های مختلف سایت.</p></article>
+    <article class="card"><div class="icon">🎨</div><h3>CSS</h3><p>طراحی رابط کاربری، جلوه‌های بصری و انیمیشن‌های مدرن.</p></article>
+    <article class="card"><div class="icon">⚡</div><h3>JavaScript</h3><p>ساخت تعامل‌ها و قابلیت‌های پویا برای وب‌سایت.</p></article>
+    <article class="card"><div class="icon">🧊</div><h3>طراحی سه‌بعدی</h3><p>علاقه‌مند به عمق، پرسپکتیو و تجربه‌های تعاملی.</p></article>
   </div>
 </section>
 
 <section class="section reveal" id="projects">
-  <h2 class="section-title">My <span>Projects</span></h2>
-
+  <h2 class="section-title">پروژه‌های <span>من</span></h2><p class="section-sub">نمونه‌هایی از مسیر خلاقیت و یادگیری</p>
   <div class="cards">
-    <div class="card project">
-      <span>PROJECT 01</span>
-      <h3>Personal Portfolio</h3>
-      <p>My first personal website powered by HTML and CSS.</p>
-    </div>
-
-    <div class="card project">
-      <span>PROJECT 02</span>
-      <h3>Coming Soon</h3>
-      <p>Something exciting is on the way.</p>
-    </div>
+    <article class="card project"><span>PROJECT 01</span><h3>وب‌سایت شخصی AmirFL</h3><p>یک پورتفولیوی شخصی با طراحی تیره، افکت‌های حرکتی و چیدمان واکنش‌گرا.</p></article>
+    <article class="card project"><span>PROJECT 02</span><h3>به‌زودی...</h3><p>پروژه‌های تازه در راه‌اند؛ این بخش با کارهای جدید کامل‌تر می‌شه.</p></article>
   </div>
 </section>
 
 <section class="section reveal" id="contact">
-  <div class="contact-area">
-    <h2>Let's Work <span>Together</span></h2>
-    <p>Have an idea? Let's create something amazing.</p>
-    <a href="mailto:your-email@example.com" class="main-btn">
-      Get In Touch →
-    </a>
+  <div class="contact-area"><h2>بیا در <span style="color:var(--cyan)">ارتباط</span> باشیم</h2><p>برای گفتگو، همکاری یا دنبال‌کردن کارهام از راه‌های زیر پیام بده.</p>
+    <a class="btn" href="https://t.me/Cagayu" target="_blank" rel="noopener noreferrer">پیام در تلگرام</a>
+    <div class="socials"><a href="https://t.me/Cagayu" target="_blank" rel="noopener noreferrer">تلگرام: @Cagayu</a><a href="https://instagram.com/amirr_aliiabadi" target="_blank" rel="noopener noreferrer">اینستاگرام: @amirr_aliiabadi</a></div>
   </div>
 </section>
+</main>
+<footer>ساخته‌شده با <span>انرژی و خلاقیت</span> | © <span id="year"></span> AmirFL</footer>
 
-<footer>
-  <p>
-  ارتباط با من:
-  <a href="https://t.me/Cagayu"
-    target="_blank">
- @cagayu
-  </a>
-</p>
-  © <span id="year"></span> AmirFL. All Rights Reserved.
-</footer>
- <script>
-document.getElementById("year").textContent =
-  new Date().getFullYear();
-
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if(entry.isIntersecting) {
-      entry.target.classList.add("show");
-    }
-  });
-}, { threshold: 0.12 });
-
-document.querySelectorAll(".reveal").forEach(item => {
-  observer.observe(item);
-});
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+const menuBtn=document.getElementById("menuBtn"),nav=document.getElementById("nav");
+menuBtn.addEventListener("click",()=>nav.classList.toggle("open"));
+nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("open")));
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("show");observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+const art=document.getElementById("heroArt");
+if(matchMedia("(pointer:fine)").matches){window.addEventListener("pointermove",e=>{const x=(e.clientX/innerWidth-.5)*10,y=(e.clientY/innerHeight-.5)*-10;art.style.transform=`rotateY(${x}deg) rotateX(${y}deg)`})}
+const canvas=document.getElementById("particles"),ctx=canvas.getContext("2d");let w,h,dots=[];
+function resize(){w=canvas.width=innerWidth;h=canvas.height=innerHeight;dots=Array.from({length:Math.min(65,Math.floor(w/18))},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.5+.3,s:Math.random()*.28+.08}))}
+function draw(){ctx.clearRect(0,0,w,h);ctx.fillStyle="#8bcfff";dots.forEach(p=>{p.y-=p.s;if(p.y<0)p.y=h;ctx.globalAlpha=.2;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill()});requestAnimationFrame(draw)}
+resize();addEventListener("resize",resize);draw();
 </script>
-<!-- Contact Section -->
-<section id="contact" class="contact-section">
-  <div class="contact-container">
-    <h2>Get In Touch</h2>
-    <p class="contact-subtitle">
-      Let's connect and stay in touch.
-    </p>
-
-    <div class="contact-cards">
-
-      <a href="https://t.me/cagayu"
-         target="_blank"
-         rel="noopener noreferrer"
-         class="contact-card telegram">
-        <span class="contact-icon">✈</span>
-        <h3>Telegram</h3>
-        <p>@cagayu</p>
-        <span class="contact-link">Message Me ↗</span>
-      </a>
-
-      <a href="https://instagram.com/amirr_aliiabadi"
-         target="_blank"
-         rel="noopener noreferrer"
-         class="contact-card instagram">
-        <span class="contact-icon">◎</span>
-        <h3>Instagram</h3>
-        <p>@amirr_aliiabadi</p>
-        <span class="contact-link">Follow Me ↗</span>
-      </a>
-
-      <a href="https://t.me/cagayu"
-         target="_blank"
-         rel="noopener noreferrer"
-         class="contact-card admin">
-        <span class="contact-icon">✉</span>
-        <h3>Contact Admin</h3>
-        <p>Direct Contact</p>
-        <span class="contact-link">Contact Me ↗</span>
-      </a>
-
-    </div>
-  </div>
-</section>
-
-<style>
-.contact-section {
-  padding: 80px 20px;
-  text-align: center;
-  color: #fff;
-}
-
-.contact-container {
-  max-width: 1000px;
-  margin: auto;
-}
-
-.contact-section h2 {
-  font-size: 32px;
-  color: #60a5fa;
-  margin-bottom: 12px;
-}
-
-.contact-subtitle {
-  color: #94a3b8;
-  margin-bottom: 35px;
-}
-
-.contact-cards {
-  display: grid;
-  grid-template-columns:
-    repeat(auto-fit, minmax(220px, 1fr));
-  gap: 22px;
-}
-
-.contact-card {
-  display: block;
-  padding: 30px 20px;
-  text-decoration: none;
-  color: #fff;
-  background: rgba(30, 41, 59, 0.65);
-  border: 1px solid rgba(96, 165, 250, 0.25);
-  border-radius: 18px;
-  transition: 0.3s ease;
-}
-
-.contact-card:hover {
-  transform: translateY(-7px);
-  border-color: #60a5fa;
-  box-shadow: 0 10px 35px rgba(59, 130, 246, 0.2);
-}
-
-.contact-icon {
-  font-size: 38px;
-  color: #60a5fa;
-}
-
-.contact-card h3 {
-  margin: 15px 0 8px;
-}
-
-.contact-card p {
-  color: #94a3b8;
-  font-size: 14px;
-}
-
-.contact-link {
-  display: inline-block;
-  margin-top: 15px;
-  color: #60a5fa;
-  font-size: 14px;
-  font-weight: bold;
-}
-
-@media (max-width: 600px) {
-  .contact-section {
-    padding: 55px 15px;
-  }
-}
-</style>
 </body>
 </html>
