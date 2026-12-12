@@ -1,10 +1,71 @@
 <!DOCTYPE html>
-<html lang="fa" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#050a16"><title>پروژه‌ها | AmirFL</title><link rel="stylesheet" href="style.css"></head>
-<body><header><a class="logo" href="index.html">Amir<span>FL.</span></a><button class="menu-btn" id="menuBtn" aria-label="باز کردن منو">☰</button><nav id="nav"><a href="index.html" class="">خانه</a><a href="about.html" class="">درباره من</a><a href="anime.html" class="">انیمه</a><a href="skills.html" class="">مهارت‌ها</a><a href="projects.html" class="active">پروژه‌ها</a><a href="contact.html" class="">ارتباط</a></nav></header>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#04061a">
+<title>پروژه‌ها | AmirFL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Lalezar&family=Vazirmatn:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="loader" id="loader"><div><div class="loader-logo">AmirFL</div><p>در حال برافراشتن بادبان…</p><div class="loader-bar"><i></i></div></div></div>
+
 <main>
-<section class="page-hero"><div class="eyebrow">MY PROJECTS</div><h1>پروژه‌های <span>من</span></h1><p class="lead">نمونه‌هایی از مسیر خلاقیت و یادگیری</p></section>
-<section class="section"><div class="cards">
-<article class="card"><span class="tag">PROJECT 01</span><h3>وب‌سایت شخصی AmirFL</h3><p>یک پورتفولیوی شخصی با طراحی تیره، افکت‌های حرکتی و چیدمان واکنش‌گرا.</p></article>
-<article class="card"><span class="tag">PROJECT 02</span><h3>به‌زودی...</h3><p>پروژه‌های تازه در راه‌اند؛ این بخش با کارهای جدید کامل‌تر می‌شه.</p></article>
-</div></section>
-</main><footer>ساخته‌شده با <span>انرژی و خلاقیت</span> | © <span id="year"></span> AmirFL</footer><script src="script.js"></script></body></html>
+  <header class="page-head">
+    <p class="eyebrow">💰 گنج‌ها</p>
+    <h1 class="sec-title" style="font-size:clamp(2.6rem,7vw,5rem)">پروژه‌ها</h1>
+    <p class="sec-sub">هر پروژه یه پوستر «تحت تعقیب» داره. (عنوان، توضیح و لینک‌ها رو با پروژه‌های واقعی خودت عوض کن)</p>
+  </header>
+
+  <section class="section">
+    <div class="grid">
+      <div class="reveal"><article class="poster" data-tilt>
+        <div class="wanted">WANTED</div>
+        <div class="pic" style="--c1:#8b5cf6;--c2:#1e1b6b"><em>01</em></div>
+        <h3>وب‌سایت شخصی AmirFL</h3>
+        <p>همین سایتی که داری می‌بینی؛ با اقیانوس سه‌بعدی و انیمیشن‌های سینمایی.</p>
+        <div class="tags"><i>HTML</i><i>CSS</i><i>Three.js</i></div>
+        <div class="bounty">★ 500,000,000</div>
+        <a class="btn" href="index.html"><span>دیدن پروژه</span></a>
+      </article></div>
+
+      <div class="reveal"><article class="poster" data-tilt>
+        <div class="wanted">WANTED</div>
+        <div class="pic" style="--c1:#0ea5e9;--c2:#1e1b4b"><em>02</em></div>
+        <h3>لندینگ‌پیج نمونه</h3>
+        <p>توضیح کوتاه پروژه‌ی دوم رو اینجا بنویس.</p>
+        <div class="tags"><i>UI</i><i>Responsive</i></div>
+        <div class="bounty">★ 300,000,000</div>
+        <a class="btn" href="#"><span>به‌زودی</span></a>
+      </article></div>
+
+      <div class="reveal"><article class="poster" data-tilt>
+        <div class="wanted">WANTED</div>
+        <div class="pic" style="--c1:#22c55e;--c2:#064e3b"><em>03</em></div>
+        <h3>فروشگاه آنلاین نمونه</h3>
+        <p>توضیح کوتاه پروژه‌ی سوم رو اینجا بنویس.</p>
+        <div class="tags"><i>JavaScript</i><i>Design</i></div>
+        <div class="bounty">★ 800,000,000</div>
+        <a class="btn" href="#"><span>به‌زودی</span></a>
+      </article></div>
+
+      <div class="reveal"><article class="poster" data-tilt>
+        <div class="wanted">WANTED</div>
+        <div class="pic" style="--c1:#7c3aed;--c2:#0b1020"><em>?</em></div>
+        <h3>پروژه‌ی بعدی</h3>
+        <p>یه ماجراجویی تازه در راهه… بزودی رونمایی می‌شه!</p>
+        <div class="tags"><i>SECRET</i></div>
+        <div class="bounty">★ ???</div>
+        <a class="btn" href="contact.html"><span>سفارش بده</span></a>
+      </article></div>
+    </div>
+  </section>
+</main>
+
+<script src="main.js" defer></script>
+<script type="module" src="scene.js"></script>
+</body>
+</html>

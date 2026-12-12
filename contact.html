@@ -1,7 +1,52 @@
 <!DOCTYPE html>
-<html lang="fa" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#050a16"><title>ارتباط با من | AmirFL</title><link rel="stylesheet" href="style.css"></head>
-<body><header><a class="logo" href="index.html">Amir<span>FL.</span></a><button class="menu-btn" id="menuBtn" aria-label="باز کردن منو">☰</button><nav id="nav"><a href="index.html" class="">خانه</a><a href="about.html" class="">درباره من</a><a href="anime.html" class="">انیمه</a><a href="skills.html" class="">مهارت‌ها</a><a href="projects.html" class="">پروژه‌ها</a><a href="contact.html" class="active">ارتباط</a></nav></header>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#04061a">
+<title>ارتباط | AmirFL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Lalezar&family=Vazirmatn:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="loader" id="loader"><div><div class="loader-logo">AmirFL</div><p>در حال برافراشتن بادبان…</p><div class="loader-bar"><i></i></div></div></div>
+
 <main>
-<section class="page-hero"><div class="eyebrow">GET IN TOUCH</div><h1>ارتباط با <span>من</span></h1><p class="lead">برای گفتگو یا دنبال‌کردن کارهام از راه تلگرام پیام بده.</p></section>
-<section class="section"><div class="contact-area"><h2>بیا در <span style="color:var(--cyan)">ارتباط</span> باشیم</h2><p>برای گفتگو، همکاری یا دنبال‌کردن کارهام پیام بده.</p><a class="btn" href="https://t.me/Call_amirr" target="_blank" rel="noopener noreferrer">پیام در تلگرام</a></div></section>
-</main><footer>ساخته‌شده با <span>انرژی و خلاقیت</span> | © <span id="year"></span> AmirFL</footer><script src="script.js"></script></body></html>
+  <header class="page-head">
+    <p class="eyebrow">🕊️ پیام‌رسان</p>
+    <h1 class="sec-title" style="font-size:clamp(2.6rem,7vw,5rem)">بیا هم‌خدمه بشیم</h1>
+    <p class="sec-sub">پروژه‌ای تو ذهنت داری؟ یه پیام بفرست تا با هم بسازیمش.</p>
+  </header>
+
+  <section class="section">
+    <div class="contact-grid">
+      <div class="glass reveal">
+        <!-- به جای your@email.com ایمیل خودت رو بنویس -->
+        <form action="mailto:your@email.com" method="post" enctype="text/plain">
+          <label for="n">اسم تو</label>
+          <input id="n" name="name" type="text" placeholder="مثلاً مانکی دی. لوفی" required>
+          <label for="e">ایمیل</label>
+          <input id="e" name="email" type="email" placeholder="you@example.com" dir="ltr" required>
+          <label for="m">پیام</label>
+          <textarea id="m" name="message" placeholder="ایده‌ت رو بنویس..." required></textarea>
+          <button class="btn" type="submit"><span>ارسال پیام ⚓</span></button>
+        </form>
+      </div>
+
+      <div class="socials reveal">
+        <!-- لینک‌ها رو با آدرس واقعی خودت جایگزین کن -->
+        <a href="https://github.com/amirflweb" target="_blank" rel="noopener"><b>💻</b> GitHub</a>
+        <a href="#"><b>✈️</b> Telegram</a>
+        <a href="#"><b>📸</b> Instagram</a>
+        <a href="mailto:your@email.com"><b>📧</b> Email</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="main.js" defer></script>
+<script type="module" src="scene.js"></script>
+</body>
+</html>

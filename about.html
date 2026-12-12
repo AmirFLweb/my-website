@@ -1,7 +1,55 @@
 <!DOCTYPE html>
-<html lang="fa" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#050a16"><title>درباره من | AmirFL</title><link rel="stylesheet" href="style.css"></head>
-<body><header><a class="logo" href="index.html">Amir<span>FL.</span></a><button class="menu-btn" id="menuBtn" aria-label="باز کردن منو">☰</button><nav id="nav"><a href="index.html" class="">خانه</a><a href="about.html" class="active">درباره من</a><a href="anime.html" class="">انیمه</a><a href="skills.html" class="">مهارت‌ها</a><a href="projects.html" class="">پروژه‌ها</a><a href="contact.html" class="">ارتباط</a></nav></header>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#04061a">
+<title>درباره من | AmirFL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Lalezar&family=Vazirmatn:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="loader" id="loader"><div><div class="loader-logo">AmirFL</div><p>در حال برافراشتن بادبان…</p><div class="loader-bar"><i></i></div></div></div>
+
 <main>
-<section class="page-hero"><div class="eyebrow">ABOUT AMIRFL</div><h1>درباره <span>من</span></h1><p class="lead">کمی درباره دنیای AmirFL</p></section>
-<section class="section"><div class="panel">سلام! من امیرم و به دنیای تکنولوژی، طراحی وب و ساخت تجربه‌های دیجیتال علاقه دارم. این وب‌سایت فضای شخصی منه؛ جایی برای نمایش علاقه‌مندی‌ها، مهارت‌ها و پروژه‌هایی که با خلاقیت می‌سازم.</div></section>
-</main><footer>ساخته‌شده با <span>انرژی و خلاقیت</span> | © <span id="year"></span> AmirFL</footer><script src="script.js"></script></body></html>
+  <header class="page-head">
+    <p class="eyebrow">⚓ پرونده‌ی خدمه</p>
+    <h1 class="sec-title" style="font-size:clamp(2.6rem,7vw,5rem)">درباره من</h1>
+  </header>
+
+  <section class="section">
+    <div class="about-grid">
+      <div class="reveal">
+        <article class="poster" data-tilt>
+          <div class="wanted">WANTED</div>
+          <div class="dead">★ FOR AWESOME WEBSITES ★</div>
+          <div class="pic" style="--c1:#8b5cf6;--c2:#1e1b6b"><em>A</em></div>
+          <h3>AmirFL</h3>
+          <p>طراح وب و رویاپرداز</p>
+          <div class="bounty">★ <span data-count="3000000000">0</span></div>
+        </article>
+      </div>
+
+      <div class="about-text reveal">
+        <!-- متن زیر رو با داستان خودت جایگزین کن -->
+        <p>سلام! من <strong>AmirFL</strong> هستم؛ یه طراح وب که عاشق ساختن تجربه‌های دیجیتالیه که آدم رو یاد یه ماجراجویی بندازه.</p>
+        <p>برای من طراحی فقط چیدن المان‌ها نیست؛ مثل یه سفر دریاییه: یه مقصد داری، مسیر رو خودت می‌سازی و تو راه چیزای جدید یاد می‌گیری.</p>
+        <p>عاشق <strong>انیمه</strong> هستم و همیشه سعی می‌کنم انرژی اون دنیا رو توی کارام بیارم: رنگ‌های جسور، حرکت و حس هیجان.</p>
+
+        <div class="timeline">
+          <div class="step reveal"><h4>۱. بادبان‌ها بالا رفت</h4><p>شروع کار با HTML و CSS و کشف اینکه یه صفحه‌ی خالی چقدر می‌تونه هیجان‌انگیز باشه.</p></div>
+          <div class="step reveal"><h4>۲. یادگیری مسیر</h4><p>رفتم سراغ JavaScript، ریسپانسیو و طراحی رابط کاربری.</p></div>
+          <div class="step reveal"><h4>۳. ساخت گنج‌ها</h4><p>ساخت پروژه‌های واقعی و پیدا کردن سبک خودم.</p></div>
+          <div class="step reveal"><h4>۴. ماجراجویی ادامه داره</h4><p>سه‌بعدی، انیمیشن و ایده‌های دیوانه‌وار بعدی!</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="main.js" defer></script>
+<script type="module" src="scene.js"></script>
+</body>
+</html>

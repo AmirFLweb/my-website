@@ -1,12 +1,50 @@
 <!DOCTYPE html>
-<html lang="fa" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#050a16"><title>مهارت‌ها | AmirFL</title><link rel="stylesheet" href="style.css"></head>
-<body><header><a class="logo" href="index.html">Amir<span>FL.</span></a><button class="menu-btn" id="menuBtn" aria-label="باز کردن منو">☰</button><nav id="nav"><a href="index.html" class="">خانه</a><a href="about.html" class="">درباره من</a><a href="anime.html" class="">انیمه</a><a href="skills.html" class="active">مهارت‌ها</a><a href="projects.html" class="">پروژه‌ها</a><a href="contact.html" class="">ارتباط</a></nav></header>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#04061a">
+<title>مهارت‌ها | AmirFL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Lalezar&family=Vazirmatn:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="loader" id="loader"><div><div class="loader-logo">AmirFL</div><p>در حال برافراشتن بادبان…</p><div class="loader-bar"><i></i></div></div></div>
+
 <main>
-<section class="page-hero"><div class="eyebrow">MY SKILLS</div><h1>مهارت‌های <span>من</span></h1><p class="lead">چیزهایی که یاد می‌گیرم و توسعه می‌دم</p></section>
-<section class="section"><div class="cards">
-<article class="card"><div class="icon">⌨️</div><h3>HTML</h3><p>ساختاردهی صفحات وب و پیاده‌سازی بخش‌های مختلف سایت.</p></article>
-<article class="card"><div class="icon">🎨</div><h3>CSS</h3><p>طراحی رابط کاربری، جلوه‌های بصری و انیمیشن‌های مدرن.</p></article>
-<article class="card"><div class="icon">⚡</div><h3>JavaScript</h3><p>ساخت تعامل‌ها و قابلیت‌های پویا برای وب‌سایت.</p></article>
-<article class="card"><div class="icon">🧊</div><h3>طراحی سه‌بعدی</h3><p>علاقه‌مند به عمق، پرسپکتیو و تجربه‌های تعاملی.</p></article>
-</div></section>
-</main><footer>ساخته‌شده با <span>انرژی و خلاقیت</span> | © <span id="year"></span> AmirFL</footer><script src="script.js"></script></body></html>
+  <header class="page-head">
+    <p class="eyebrow">🔥 سطح قدرت</p>
+    <h1 class="sec-title" style="font-size:clamp(2.6rem,7vw,5rem)">مهارت‌ها</h1>
+    <p class="sec-sub">هر نوار نشون‌دهنده‌ی سطح تسلطمه. (درصدها رو با واقعیت خودت تنظیم کن: عدد data-level)</p>
+  </header>
+
+  <section class="section">
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">
+      <div class="glass reveal">
+        <div class="skill"><div class="row"><span>HTML &amp; CSS</span><em>90%</em></div><div class="bar"><div class="fill" data-level="90"></div></div></div>
+        <div class="skill"><div class="row"><span>JavaScript</span><em>75%</em></div><div class="bar"><div class="fill" data-level="75"></div></div></div>
+        <div class="skill"><div class="row"><span>طراحی رابط کاربری (UI)</span><em>80%</em></div><div class="bar"><div class="fill" data-level="80"></div></div></div>
+      </div>
+      <div class="glass reveal">
+        <div class="skill"><div class="row"><span>طراحی ریسپانسیو و RTL</span><em>85%</em></div><div class="bar"><div class="fill" data-level="85"></div></div></div>
+        <div class="skill"><div class="row"><span>انیمیشن و افکت</span><em>70%</em></div><div class="bar"><div class="fill" data-level="70"></div></div></div>
+        <div class="skill"><div class="row"><span>Git &amp; GitHub</span><em>65%</em></div><div class="bar"><div class="fill" data-level="65"></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="sec-title reveal">ابزارهای من</h2>
+    <p class="sec-sub reveal">سلاح‌هایی که توی هر ماجراجویی همراهمن.</p>
+    <div class="chips reveal">
+      <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Three.js</span><span>Tailwind</span><span>React</span><span>Figma</span><span>GitHub Pages</span><span>VS Code</span>
+    </div>
+  </section>
+</main>
+
+<script src="main.js" defer></script>
+<script type="module" src="scene.js"></script>
+</body>
+</html>

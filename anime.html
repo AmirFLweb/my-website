@@ -1,11 +1,52 @@
 <!DOCTYPE html>
-<html lang="fa" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#050a16"><title>کاراکترهای مورد علاقه | AmirFL</title><link rel="stylesheet" href="style.css"></head>
-<body><header><a class="logo" href="index.html">Amir<span>FL.</span></a><button class="menu-btn" id="menuBtn" aria-label="باز کردن منو">☰</button><nav id="nav"><a href="index.html" class="">خانه</a><a href="about.html" class="">درباره من</a><a href="anime.html" class="active">انیمه</a><a href="skills.html" class="">مهارت‌ها</a><a href="projects.html" class="">پروژه‌ها</a><a href="contact.html" class="">ارتباط</a></nav></header>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#04061a">
+<title>انیمه | AmirFL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Lalezar&family=Vazirmatn:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="loader" id="loader"><div><div class="loader-logo">AmirFL</div><p>در حال برافراشتن بادبان…</p><div class="loader-bar"><i></i></div></div></div>
+
 <main>
-<section class="page-hero"><div class="eyebrow">ANIME WORLD</div><h1>کاراکترهای <span>مورد علاقه</span></h1><p class="lead">الهام‌گرفته از دنیای انیمه؛ با حال‌وهوای تاریک و حماسی</p></section>
-<section class="section"><div class="cards">
-<article class="card"><div class="icon">う</div><h3>ساسکه اوچیها</h3><p>تمرکز، قدرت و اراده؛ یکی از چهره‌های ماندگار دنیای ناروتو.</p><span class="tag">NARUTO • UCHIHA</span></article>
-<article class="card"><div class="icon">影</div><h3>ناروتو اوزوماکی</h3><p>پشتکار و تسلیم‌نشدن؛ نماد حرکت رو به جلو و رسیدن به هدف.</p><span class="tag">NARUTO • UZUMAKI</span></article>
-<article class="card"><div class="icon">斬</div><h3>ایچیگو کوروساکی</h3><p>شجاعت و محافظت از دیگران؛ قهرمان دنیای بلیچ.</p><span class="tag">BLEACH • KUROSAKI</span></article>
-</div></section>
-</main><footer>ساخته‌شده با <span>انرژی و خلاقیت</span> | © <span id="year"></span> AmirFL</footer><script src="script.js"></script></body></html>
+  <header class="page-head">
+    <p class="eyebrow">⚔️ جزیره‌ی انیمه</p>
+    <h1 class="sec-title" style="font-size:clamp(2.6rem,7vw,5rem)">انیمه‌های محبوب من</h1>
+    <p class="sec-sub">رو کارت‌ها موس ببر تا ۳بعدی بچرخن! (لیست و امتیازها رو با سلیقه‌ی خودت عوض کن)</p>
+  </header>
+
+  <section class="section">
+    <div class="grid">
+      <!-- هر کارت یه انیمه‌ست؛ می‌تونی کپی و ویرایشش کنی -->
+      <div class="reveal"><article class="anime-card" data-tilt><div class="art" style="--c1:#0ea5e9;--c2:#7a1010"><b>ONE<br>PIECE</b></div><div class="body"><h3>وان‌پیس</h3><p class="genre">ماجراجویی • شونن • دزدان دریایی</p><div class="stars">★★★★★</div></div></article></div>
+      <div class="reveal"><article class="anime-card" data-tilt><div class="art" style="--c1:#ff7a1a;--c2:#1e3a8a"><b>NARUTO</b></div><div class="body"><h3>ناروتو</h3><p class="genre">اکشن • نینجا • شونن</p><div class="stars">★★★★★</div></div></article></div>
+      <div class="reveal"><article class="anime-card" data-tilt><div class="art" style="--c1:#475569;--c2:#7f1d1d"><b>ATTACK ON<br>TITAN</b></div><div class="body"><h3>حمله به تایتان</h3><p class="genre">اکشن • درام • تاریک</p><div class="stars">★★★★★</div></div></article></div>
+      <div class="reveal"><article class="anime-card" data-tilt><div class="art" style="--c1:#10b981;--c2:#0f172a"><b>DEMON<br>SLAYER</b></div><div class="body"><h3>شیطان‌کش</h3><p class="genre">اکشن • فانتزی • شونن</p><div class="stars">★★★★☆</div></div></article></div>
+      <div class="reveal"><article class="anime-card" data-tilt><div class="art" style="--c1:#7c3aed;--c2:#0b1020"><b>JUJUTSU<br>KAISEN</b></div><div class="body"><h3>جوجوتسو کایسن</h3><p class="genre">اکشن • ماوراءطبیعی • تاریک</p><div class="stars">★★★★☆</div></div></article></div>
+      <div class="reveal"><article class="anime-card" data-tilt><div class="art" style="--c1:#22c55e;--c2:#1e293b"><b>HUNTER<br>x HUNTER</b></div><div class="body"><h3>هانتر × هانتر</h3><p class="genre">ماجراجویی • استراتژی • شونن</p><div class="stars">★★★★★</div></div></article></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="sec-title reveal">گالری</h2>
+    <p class="sec-sub reveal">روی هر عکس کلیک کن تا بزرگ بشه. عکس‌ها رو کنار فایل‌های سایت با اسم gallery1.jpg تا gallery6.jpg بذار.</p>
+    <div class="gallery">
+      <div class="reveal zoom"><figure class="shot"><img src="gallery1.jpg" alt="وان‌پیس"><figcaption>وان‌پیس</figcaption></figure></div>
+      <div class="reveal zoom"><figure class="shot"><img src="gallery2.jpg" alt="ناروتو"><figcaption>ناروتو</figcaption></figure></div>
+      <div class="reveal zoom"><figure class="shot"><img src="gallery3.jpg" alt="حمله به تایتان"><figcaption>حمله به تایتان</figcaption></figure></div>
+      <div class="reveal zoom"><figure class="shot"><img src="gallery4.jpg" alt="شیطان‌کش"><figcaption>شیطان‌کش</figcaption></figure></div>
+      <div class="reveal zoom"><figure class="shot"><img src="gallery5.jpg" alt="جوجوتسو کایسن"><figcaption>جوجوتسو کایسن</figcaption></figure></div>
+      <div class="reveal zoom"><figure class="shot"><img src="gallery6.jpg" alt="هانتر × هانتر"><figcaption>هانتر × هانتر</figcaption></figure></div>
+    </div>
+  </section>
+</main>
+
+<script src="main.js" defer></script>
+<script type="module" src="scene.js"></script>
+</body>
+</html>
